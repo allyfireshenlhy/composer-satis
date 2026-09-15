@@ -2,8 +2,7 @@
     "name": "Allyfire Composer Satis",
     "homepage": "https://satis.allyfireshen.com",
     "repositories": [
-        {"type": "vcs", "url": "git@codeup.aliyun.com:5f61a83ad24814603933e79f/Components/helper.git"},
-        {"type": "vcs", "url": "git@codeup.aliyun.com:5f61a83ad24814603933e79f/Components/basic.git"}
+        {"type": "vcs", "url": "git@github.com:allyfireshane/helper.git"}
     ],
     "archive": {
         "directory": "dist",
@@ -13,7 +12,6 @@
     },
     "require": {
         "allyfire/helper": "*",
-        "allyfire/basic": "*"
     },
     "require-all": false,
     "require-dependencies": true,
